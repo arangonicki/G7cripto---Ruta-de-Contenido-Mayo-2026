@@ -1,0 +1,1 @@
+# G7cripto---Ruta-de-Contenido-Mayo-2026
